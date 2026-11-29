@@ -41,3 +41,13 @@
 
 /robots.txt
   Cache-Control: public, max-age=3600
+
+# Schriften: Dateinamen ändern sich nie -> 1 Jahr, immutable
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# CSS: wird per ?v=JJJJMMTT in jedem <link> versioniert.
+# WICHTIG: Bei jeder CSS-Änderung den ?v=-Wert sitewide hochzählen,
+# sonst sehen wiederkehrende Besucher bis zu 7 Tage die alte Version.
+/assets/css/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400

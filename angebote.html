@@ -25,8 +25,8 @@
 <title>Garagen kaufen Dinslaken – aktuelle Angebote 2026</title>
 <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/assets/css/city.css">
+<link rel="stylesheet" href="/assets/fonts/fonts.css?v=20261129">
+<link rel="stylesheet" href="/assets/css/city.css?v=20261129">
 
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
@@ -363,19 +363,16 @@
 </div>
 
 <!-- FOOTER -->
-<footer>
-  <div class="container">
-    <div class="footer-inner">
-      <div style="display:flex;align-items:center;gap:10px">
-        <div class="nav-logo-icon" style="width:26px;height:26px;font-size:13px">G</div>
-        <span class="footer-copy">© 2026 GaragenKapital · Keine Gewähr für Aktualität der Angebote · Keine Anlageberatung</span>
-      </div>
-      <ul class="footer-links">
-        <li><a href="impressum.html">Impressum</a></li>
-        <li><a href="datenschutz.html">Datenschutz</a></li>
-      </ul>
-    </div>
+<div class="container gk-more"><div class="gk-related"><div class="gk-related-h">📚 Passende Ratgeber für Investoren</div><div class="related-grid"><a href="garagen-als-kapitalanlage.html" class="related-card"><div class="related-tag">Grundlagen</div><div class="related-title">Garagen als Kapitalanlage: Rendite, Risiken &amp; Kosten</div></a><a href="ratgeber-kaufcheckliste.html" class="related-card"><div class="related-tag">Kauf</div><div class="related-title">Kaufcheckliste: 15 Punkte vor dem Garagenkauf</div></a><a href="fallstudie-garage-8000-euro-nrw.html" class="related-card"><div class="related-tag">Fallstudie</div><div class="related-title">Fallstudie: 8.000 € Garage mit 7 % Nettorendite</div></a><a href="ratgeber-steuern.html" class="related-card"><div class="related-tag">Steuern</div><div class="related-title">Steuern bei der Garagenvermietung</div></a><a href="mietvertrag-garage-stellplatz.html" class="related-card"><div class="related-tag">Vorlage</div><div class="related-title">Mietvertrag Garage: Kostenlose Muster-Vorlage</div></a><a href="garagen-renditerechner.html" class="related-card"><div class="related-tag">Tool</div><div class="related-title">Renditerechner: Lohnt sich das Objekt?</div></a></div></div></div>
+<footer class="gk-footer">
+  <div class="gk-f-inner">
+    <div class="gk-f-brand"><a href="index.html" class="gk-f-logo"><span class="gk-f-icon">G</span>Garagen<span>Kapital</span></a><p>Unabhängiges Portal für Garagen und Stellplätze als Kapitalanlage – mit Marktdaten aus NRW, Ratgebern und kostenlosen Rechnern.</p></div>
+    <div class="gk-f-col"><div class="gk-f-h">Einstieg</div><a href="garagen-als-kapitalanlage.html">Garagen als Kapitalanlage</a><a href="ratgeber-einsteiger.html">Einsteiger-Guide</a><a href="ratgeber-kaufcheckliste.html">Kaufcheckliste</a><a href="garage-vs-etf.html">Garage vs. ETF</a><a href="fallstudie-garage-8000-euro-nrw.html">Fallstudie 8.000 € Garage</a><a href="faq.html">FAQ</a></div>
+    <div class="gk-f-col"><div class="gk-f-h">Steuern &amp; Recht</div><a href="ratgeber-steuern.html">Steuern</a><a href="abschreibung-garage-stellplatz.html">Abschreibung (AfA)</a><a href="garage-verkaufen.html">Garage verkaufen</a><a href="mietvertrag-garage-stellplatz.html">Mietvertrag-Muster</a><a href="kuendigung-garagenmietvertrag.html">Kündigung</a><a href="mietanpassung-mieterhoehung-garage.html">Mieterhöhung</a></div>
+    <div class="gk-f-col"><div class="gk-f-h">Märkte NRW</div><a href="nrw.html">NRW-Übersicht</a><a href="ruhrgebiet.html">Ruhrgebiet</a><a href="essen.html">Essen</a><a href="duesseldorf.html">Düsseldorf</a><a href="koeln.html">Köln</a><a href="dortmund.html">Dortmund</a><a href="duisburg.html">Duisburg</a></div>
+    <div class="gk-f-col"><div class="gk-f-h">Tools &amp; Info</div><a href="garagen-renditerechner.html">Renditerechner</a><a href="finanzierungsrechner.html">Finanzierungsrechner</a><a href="ratgeber.html">Alle Ratgeber</a><a href="blog.html">Blog</a><a href="ueber-uns.html">Über uns</a><a href="mailto:kontakt@garagenkapital.de">Kontakt</a></div>
   </div>
+  <div class="gk-f-bottom"><span>© 2026 GaragenKapital · Alle Angaben ohne Gewähr · Keine Anlageberatung</span><span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span></div>
 </footer>
 
 <script>function filterCards(e,t){document.querySelectorAll(".filter-btn").forEach(e=>e.classList.remove("active")),t.classList.add("active"),document.querySelectorAll(".angebot-card").forEach(t=>{"all"===e||t.dataset.type===e?t.style.display="flex":t.style.display="none"})}</script>
@@ -393,13 +390,14 @@
       <div style="width:26px;height:26px;background:#0f2444;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:13px;font-family:'Fraunces',serif">G</div>
       <span style="font-family:'Fraunces',serif;font-size:15px;font-weight:700;color:#1a1814">Garagen<span style="color:#0f2444">Kapital</span></span>
     </a>
-    <div onclick="sbClose()" style="cursor:pointer;width:28px;height:28px;background:#f5f4f1;border:1px solid #e2ddd6;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#5c564e;font-size:14px">✕</div>
+    <button type="button" aria-label="Menü schließen" onclick="sbClose()" style="cursor:pointer;width:28px;height:28px;background:#f5f4f1;border:1px solid #e2ddd6;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#5c564e;font-size:14px">✕</button>
   </div>
   <div style="padding:8px 0 16px;flex:1;overflow-y:auto">
-    <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#726e6a;padding:12px 18px 4px">Hauptseiten</div>
+        <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#726e6a;padding:12px 18px 4px">Hauptseiten</div>
     <a href="index.html" class="sb-item">🏠 Startseite</a>
-    <a href="angebote.html" style="display:block;padding:8px 15px;text-decoration:none;color:#0f2444;background:rgba(15,36,68,0.1);font-weight:700;border-left:3px solid #0f2444">🔍 Aktuelle Angebote</a>
+    <a href="angebote.html" aria-current="page" style="display:block;padding:8px 15px;text-decoration:none;color:#0f2444;background:rgba(15,36,68,0.1);font-weight:700;border-left:3px solid #0f2444">🔍 Aktuelle Angebote</a>
     <a href="anbieter-vergleich.html" class="sb-item">⭐ Anbieter-Vergleich</a>
+    <a href="ueber-uns.html" class="sb-item">👋 Über uns</a>
     <hr style="border:none;border-top:1px solid #e2ddd6;margin:6px 18px">
     <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#726e6a;padding:12px 18px 4px">🛠️ Tools &amp; Rechner</div>
     <a href="garagen-renditerechner.html" class="sb-item">🧮 Renditerechner</a>
@@ -408,45 +406,52 @@
     <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#726e6a;padding:12px 18px 4px">Städte &amp; Märkte</div>
     <a href="nrw.html" class="sb-item">🗺️ NRW Übersicht</a>
     <a href="ruhrgebiet.html" class="sb-item">🏭 Ruhrgebiet</a>
-    <a href="essen.html" class="sb-item">📍 Essen</a>
-    <a href="duesseldorf.html" class="sb-item">📍 Düsseldorf</a>
+    <a href="bochum.html" class="sb-item">📍 Bochum</a>
+    <a href="dinslaken.html" class="sb-item">📍 Dinslaken</a>
+    <a href="dortmund.html" class="sb-item">📍 Dortmund</a>
     <a href="duisburg.html" class="sb-item">📍 Duisburg</a>
+    <a href="duesseldorf.html" class="sb-item">📍 Düsseldorf</a>
+    <a href="essen.html" class="sb-item">📍 Essen</a>
+    <a href="gelsenkirchen.html" class="sb-item">📍 Gelsenkirchen</a>
     <a href="koeln.html" class="sb-item">📍 Köln</a>
+    <a href="krefeld.html" class="sb-item">📍 Krefeld</a>
+    <a href="muelheim.html" class="sb-item">📍 Mülheim</a>
     <a href="oberhausen.html" class="sb-item">📍 Oberhausen</a>
     <a href="wuppertal.html" class="sb-item">📍 Wuppertal</a>
-    <a href="dinslaken.html" class="sb-item">📍 Dinslaken</a>
-    <a href="bochum.html" class="sb-item">📍 Bochum</a>
-    <a href="dortmund.html" class="sb-item">📍 Dortmund</a>
-    <a href="muelheim.html" class="sb-item">📍 Mülheim</a>
-    <a href="krefeld.html" class="sb-item">📍 Krefeld</a>
-    <a href="gelsenkirchen.html" class="sb-item">📍 Gelsenkirchen</a>
     <hr style="border:none;border-top:1px solid #e2ddd6;margin:6px 18px">
-    <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#726e6a;padding:12px 18px 4px">Ratgeber &amp; Wissen</div>
+    <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#726e6a;padding:12px 18px 4px">Grundlagen &amp; Kauf</div>
     <a href="ratgeber.html" class="sb-item">📚 Alle Ratgeber</a>
-    <a href="garage-vs-etf.html" class="sb-item">⚖️ Garage vs. ETF</a>
-    <a href="garagenverordnung-nrw.html" class="sb-item">📐 Garagenverordnung (GaVO)</a>
-    <a href="wallbox-mietgarage-nachruesten.html" class="sb-item">🔌 Wallbox nachrüsten</a>
+    <a href="garagen-als-kapitalanlage.html" class="sb-item">💰 Garagen als Kapitalanlage</a>
     <a href="ratgeber-einsteiger.html" class="sb-item">🏗️ Einsteiger-Guide</a>
-    <a href="ratgeber-steuern.html" class="sb-item">💰 Steuern</a>
     <a href="ratgeber-kaufcheckliste.html" class="sb-item">✅ Kaufcheckliste</a>
-    <a href="ratgeber-finanzierung.html" class="sb-item">💳 Finanzierung</a>
-    <a href="ratgeber-skalierung.html" class="sb-item">📈 Skalierung</a>
-    <a href="garagenpark-kaufen-investoren.html" class="sb-item">🏢 Garagenparks kaufen</a>
-    <a href="kuendigung-garagenmietvertrag.html" class="sb-item">⚖️ Kündigung Garagenmietvertrag</a>
-    <a href="mietanpassung-mieterhoehung-garage.html" class="sb-item">📈 Mieterhöhung Garage</a>
-    <a href="kaution-garage-stellplatz.html" class="sb-item">🔐 Kaution Garage</a>
+    <a href="garage-vs-etf.html" class="sb-item">⚖️ Garage vs. ETF</a>
+    <a href="fallstudie-garage-8000-euro-nrw.html" class="sb-item">📊 Fallstudie 8.000 € Garage</a>
     <a href="teileigentum-sondernutzungsrecht-garage.html" class="sb-item">📑 Teileigentum vs. Sondernutzungsrecht</a>
     <a href="erbbaurecht-garage-pachtland.html" class="sb-item">🏛️ Erbbaurecht &amp; Pachtland</a>
-    <a href="garagenmieter-zahlt-nicht-raeumung-pfandrecht.html" class="sb-item">🚨 Mieter zahlt nicht</a>
-    <a href="garagen-finanzieren-hebeleffekt.html" class="sb-item">📐 Fremdkapitalhebel</a>
-    <a href="fallstudie-garage-8000-euro-nrw.html" class="sb-item">📊 Fallstudie 8.000 € Garage</a>
-    <a href="mietvertrag-garage-stellplatz.html" class="sb-item">📄 Mietvertrag Muster</a>
-    <a href="nebenkosten-garage-stellplatz.html" class="sb-item">🧾 Nebenkosten-Umlage</a>
-    <a href="instandhaltungsruecklage-tiefgaragenstellplatz.html" class="sb-item">🔧 Instandhaltungsrücklage</a>
-    <a href="garage-verkaufen.html" class="sb-item">🏷️ Garage verkaufen</a>
-    <a href="garagenversicherung.html" class="sb-item">🛡️ Garagenversicherung</a>
-    <a href="abschreibung-garage-stellplatz.html" class="sb-item">🧾 Abschreibung (AfA)</a>
     <a href="faq.html" class="sb-item">❓ FAQ</a>
+    <hr style="border:none;border-top:1px solid #e2ddd6;margin:6px 18px">
+    <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#726e6a;padding:12px 18px 4px">Finanzierung &amp; Steuern</div>
+    <a href="ratgeber-finanzierung.html" class="sb-item">💳 Finanzierung</a>
+    <a href="garagen-finanzieren-hebeleffekt.html" class="sb-item">📐 Fremdkapitalhebel</a>
+    <a href="ratgeber-steuern.html" class="sb-item">💶 Steuern</a>
+    <a href="abschreibung-garage-stellplatz.html" class="sb-item">🧾 Abschreibung (AfA)</a>
+    <a href="garage-verkaufen.html" class="sb-item">🏷️ Garage verkaufen</a>
+    <a href="ratgeber-skalierung.html" class="sb-item">📈 Portfolio skalieren</a>
+    <a href="garagenpark-kaufen-investoren.html" class="sb-item">🏢 Garagenparks kaufen</a>
+    <hr style="border:none;border-top:1px solid #e2ddd6;margin:6px 18px">
+    <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#726e6a;padding:12px 18px 4px">Vermietung &amp; Recht</div>
+    <a href="mietvertrag-garage-stellplatz.html" class="sb-item">📄 Mietvertrag-Muster</a>
+    <a href="kaution-garage-stellplatz.html" class="sb-item">🔐 Kaution</a>
+    <a href="mietanpassung-mieterhoehung-garage.html" class="sb-item">📈 Mieterhöhung</a>
+    <a href="nebenkosten-garage-stellplatz.html" class="sb-item">🧾 Nebenkosten-Umlage</a>
+    <a href="kuendigung-garagenmietvertrag.html" class="sb-item">⚖️ Kündigung</a>
+    <a href="garagenmieter-zahlt-nicht-raeumung-pfandrecht.html" class="sb-item">🚨 Mieter zahlt nicht</a>
+    <a href="garagenverordnung-nrw.html" class="sb-item">📐 Garagenverordnung (GaVO)</a>
+    <hr style="border:none;border-top:1px solid #e2ddd6;margin:6px 18px">
+    <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#726e6a;padding:12px 18px 4px">Kosten &amp; Ausstattung</div>
+    <a href="instandhaltungsruecklage-tiefgaragenstellplatz.html" class="sb-item">🔧 Instandhaltungsrücklage</a>
+    <a href="garagenversicherung.html" class="sb-item">🛡️ Garagenversicherung</a>
+    <a href="wallbox-mietgarage-nachruesten.html" class="sb-item">🔌 Wallbox nachrüsten</a>
     <hr style="border:none;border-top:1px solid #e2ddd6;margin:6px 18px">
     <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#726e6a;padding:12px 18px 4px">Blog</div>
     <a href="blog.html" class="sb-item">✍️ Alle Artikel</a>
