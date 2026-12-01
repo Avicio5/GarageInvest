@@ -71,3 +71,27 @@ h2[id]{scroll-margin-top:84px}
 .gk-toc ol{list-style:decimal!important;padding-left:20px!important;margin:10px 0 0!important}
 .gk-toc li{display:list-item!important;border:0!important;padding:0 0 0 4px!important;margin:5px 0!important;font-size:15px;line-height:1.45;counter-increment:none}
 .gk-toc li::marker{color:var(--navy);font-weight:700}
+/* gk-download */
+.download-box{background:var(--navy);border-radius:20px;padding:36px 28px;margin:32px 0 40px;text-align:center;position:relative;overflow:hidden}
+.download-icon{font-size:36px;margin-bottom:12px}
+.download-title{font-family:"Fraunces",serif;font-weight:800;font-size:24px;color:#fff;margin-bottom:8px}
+.download-desc{font-size:14px;color:rgba(255,255,255,.78);margin-bottom:24px;max-width:460px;margin-left:auto;margin-right:auto}
+.download-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.dl-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:13px 22px;border-radius:10px;transition:transform .15s,opacity .15s}
+.download-box a.dl-btn{color:var(--navy)!important;border-bottom:none}
+.download-box a.dl-btn.outline{background:0 0;color:#fff!important;border:1px solid rgba(255,255,255,.45)}
+.dl-btn:hover{transform:translateY(-2px);opacity:.92}
+.download-fine{font-size:12px;color:rgba(255,255,255,.65)!important;margin-top:16px}
+.download-sub{font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:rgba(255,255,255,.7);margin:22px 0 10px}
+
+/* gk-datatable */
+.data-table{width:100%;border-collapse:collapse;font-size:14px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+.data-table th{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:11px 16px;color:var(--text-dim,#726e6a);text-align:left;border-bottom:2px solid var(--border2,var(--border));background:var(--surface2,var(--surface))}
+.data-table td{padding:12px 16px;border-bottom:1px solid rgba(46,44,40,.15);color:var(--text-muted);vertical-align:middle}
+.data-table tr:last-child td{border-bottom:none}
+.data-table td strong{color:var(--text)}
+
+/* gk-tablewrap */
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:24px 0}
+.table-wrap .data-table{margin:0}
+@media (max-width:560px){.data-table th,.data-table td{padding:9px 10px;font-size:13.5px}}
