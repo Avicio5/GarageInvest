@@ -38,13 +38,13 @@
   </url>
   <url>
     <loc>https://garagenkapital.de/ruhrgebiet.html</loc>
-    <lastmod>2026-05-10</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://garagenkapital.de/ratgeber.html</loc>
-    <lastmod>2026-05-10</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -140,13 +140,13 @@
   </url>
   <url>
     <loc>https://garagenkapital.de/essen.html</loc>
-    <lastmod>2026-05-10</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://garagenkapital.de/duisburg.html</loc>
-    <lastmod>2026-05-10</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -188,7 +188,7 @@
   </url>
   <url>
     <loc>https://garagenkapital.de/ratgeber-steuern.html</loc>
-    <lastmod>2026-05-10</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -254,7 +254,7 @@
   </url>
   <url>
     <loc>https://garagenkapital.de/fallstudie-garage-8000-euro-nrw.html</loc>
-    <lastmod>2026-07-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -284,7 +284,7 @@
   </url>
   <url>
     <loc>https://garagenkapital.de/nebenkosten-garage-stellplatz.html</loc>
-    <lastmod>2026-07-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -309,6 +309,12 @@
   <url>
     <loc>https://garagenkapital.de/abschreibung-garage-stellplatz.html</loc>
     <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://garagenkapital.de/grundsteuer-garage-stellplatz.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

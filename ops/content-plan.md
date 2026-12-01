@@ -7,7 +7,7 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 
 | Gruppe | Seiten | Zuletzt geprüft |
 |---|---|---|
-| 1 | nrw.html, ruhrgebiet.html, essen.html, duisburg.html | – |
+| 1 | nrw.html, ruhrgebiet.html, essen.html, duisburg.html | 2026-12-01 (Einwohner/Fakten korrigiert; Kaufpreise/Mieten nicht verifizierbar, Portale blocken Abruf) |
 | 2 | dortmund.html, bochum.html, gelsenkirchen.html, oberhausen.html | – |
 | 3 | duesseldorf.html, koeln.html, krefeld.html, wuppertal.html | – |
 | 4 | muelheim.html, dinslaken.html, angebote.html, anbieter-vergleich.html | – |
@@ -22,7 +22,6 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 
 ## Themen-Backlog (Ideen, Reihenfolge ist ein Vorschlag – Search-Console-Daten haben Vorrang)
 
-- Grundsteuer für Garage & Stellplatz nach der Reform (NRW-Modell, Rechenbeispiel)
 - Tiefgaragenstellplatz kaufen: Worauf achten? (Teilungserklärung, Hausgeld, Rücklage)
 - Garage per Zwangsversteigerung kaufen: Ablauf, Risiken, Chancen
 - Garage als Lagerraum / an Gewerbe vermieten (Umsatzsteuer-Option, Vertrag)
@@ -30,14 +29,19 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 - Garagenwert ermitteln: Ertragswert, Vergleichswert, Faustformeln
 - Garage kaufen ohne Eigenkapital: Was realistisch ist
 - Duplex-Parker / Doppelparker als Investment
+- Tiefgaragenstellplatz ohne Wohnung kaufen: Grundsteuer, Hausgeld, Vermietung an Externe
+- Garagenhof-Zufahrt & Miteigentum: Rechte, Kosten, Streitfälle
+- Bodenrichtwert verstehen (BORIS.NRW) für Garagenkäufer
 - Neue Stadtseiten am Niederrhein / im Ruhrgebiet: Oberhausen-Umland, Voerde, Wesel, Moers, Bottrop, Herne, Recklinghausen, Hamm
 
 ## Veröffentlichte neue Artikel
 
 | Datum | Datei | Fokus-Keyword |
 |---|---|---|
+| 2026-12-01 | grundsteuer-garage-stellplatz.html | Grundsteuer Garage / Stellplatz NRW |
 
 ## Lauf-Protokoll
 
 | Datum | Neuer Artikel | Geprüfte Gruppe | Wichtigste Änderungen | Offene Punkte für Fynn |
 |---|---|---|---|---|
+| 2026-12-01 | grundsteuer-garage-stellplatz.html | 1 | Essen: zweitgrößte (nicht größte) Ruhrgebietsstadt, ~575k EW, „UNESCO-Kulturhauptstadt“ korrigiert; Duisburg ~500k EW, „Meideborn“ entfernt; Ruhrgebiet ~5,1 Mio. EW. Artikel in Sitemap, Ratgeber, Sidebar (alle Seiten), Related (3), Inline-Links (3). | GSC-Ordner in Drive leer; Preise/Mieten Gruppe 1 nicht gegen Portale prüfbar; Essen KPI 5–7 % vs. Tabelle 4,5–6 % uneinheitlich; Hebesätze Essen/Gelsenkirchen 2026 nur als Vorschlag belegt; OVG 14 A 296/26 beobachten. |
