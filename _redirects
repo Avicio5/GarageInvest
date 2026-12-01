@@ -6,3 +6,6 @@ https://www.garagenkapital.de/*  https://garagenkapital.de/:splat  301!
 http://www.garagenkapital.de/*   https://garagenkapital.de/:splat  301!
 # /index.html → /
 /index.html  /  301
+
+# Interne Arbeitsdateien sperren
+/ops/*  /404.html  404!

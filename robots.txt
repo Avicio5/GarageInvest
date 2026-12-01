@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /ops/
 Allow: /
 
 Sitemap: https://garagenkapital.de/sitemap.xml
