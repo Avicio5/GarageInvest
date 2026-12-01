@@ -8,7 +8,7 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 | Gruppe | Seiten | Zuletzt geprüft |
 |---|---|---|
 | 1 | nrw.html, ruhrgebiet.html, essen.html, duisburg.html | 2026-12-01 (Einwohner/Fakten korrigiert; Kaufpreise/Mieten nicht verifizierbar, Portale blocken Abruf) |
-| 2 | dortmund.html, bochum.html, gelsenkirchen.html, oberhausen.html | – |
+| 2 | dortmund.html, bochum.html, gelsenkirchen.html, oberhausen.html | 2026-12-01 (Einwohner IT.NRW, RUB-Studierende, Centro korrigiert; Preise/Mieten nicht verifizierbar) |
 | 3 | duesseldorf.html, koeln.html, krefeld.html, wuppertal.html | – |
 | 4 | muelheim.html, dinslaken.html, angebote.html, anbieter-vergleich.html | – |
 | 5 | ratgeber-steuern.html, abschreibung-garage-stellplatz.html, garage-verkaufen.html, faq.html | – |
@@ -23,7 +23,6 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 ## Themen-Backlog (Ideen, Reihenfolge ist ein Vorschlag – Search-Console-Daten haben Vorrang)
 
 - Tiefgaragenstellplatz kaufen: Worauf achten? (Teilungserklärung, Hausgeld, Rücklage)
-- Garage per Zwangsversteigerung kaufen: Ablauf, Risiken, Chancen
 - Garage als Lagerraum / an Gewerbe vermieten (Umsatzsteuer-Option, Vertrag)
 - Carport, Stellplatz oder Garage: Was bringt die beste Rendite?
 - Garagenwert ermitteln: Ertragswert, Vergleichswert, Faustformeln
@@ -32,6 +31,7 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 - Tiefgaragenstellplatz ohne Wohnung kaufen: Grundsteuer, Hausgeld, Vermietung an Externe
 - Garagenhof-Zufahrt & Miteigentum: Rechte, Kosten, Streitfälle
 - Bodenrichtwert verstehen (BORIS.NRW) für Garagenkäufer
+- Teilungsversteigerung bei geerbten Garagen: Ablauf und Alternativen
 - Neue Stadtseiten am Niederrhein / im Ruhrgebiet: Oberhausen-Umland, Voerde, Wesel, Moers, Bottrop, Herne, Recklinghausen, Hamm
 
 ## Veröffentlichte neue Artikel
@@ -39,9 +39,11 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 | Datum | Datei | Fokus-Keyword |
 |---|---|---|
 | 2026-12-01 | grundsteuer-garage-stellplatz.html | Grundsteuer Garage / Stellplatz NRW |
+| 2026-12-01 | garage-zwangsversteigerung-kaufen.html | Garage Zwangsversteigerung kaufen |
 
 ## Lauf-Protokoll
 
 | Datum | Neuer Artikel | Geprüfte Gruppe | Wichtigste Änderungen | Offene Punkte für Fynn |
 |---|---|---|---|---|
 | 2026-12-01 | grundsteuer-garage-stellplatz.html | 1 | Essen: zweitgrößte (nicht größte) Ruhrgebietsstadt, ~575k EW, „UNESCO-Kulturhauptstadt“ korrigiert; Duisburg ~500k EW, „Meideborn“ entfernt; Ruhrgebiet ~5,1 Mio. EW. Artikel in Sitemap, Ratgeber, Sidebar (alle Seiten), Related (3), Inline-Links (3). | GSC-Ordner in Drive leer; Preise/Mieten Gruppe 1 nicht gegen Portale prüfbar; Essen KPI 5–7 % vs. Tabelle 4,5–6 % uneinheitlich; Hebesätze Essen/Gelsenkirchen 2026 nur als Vorschlag belegt; OVG 14 A 296/26 beobachten. |
+| 2026-12-01 (Sonderlauf) | garage-zwangsversteigerung-kaufen.html | 2 | Dortmund ~600k EW, größte Ruhrgebietsstadt; Bochum ~360k, RUB rund 38.000 Studierende (statt 45.000); Gelsenkirchen ~268k; Oberhausen ~214k, Centro nicht „größtes Einkaufszentrum Europas“. Unbelegte „20–30 % unter Marktwert“ und zvg.de → ZVG-Portal korrigiert; FAQ-Notar-Aussage präzisiert. | GSC-Ordner weiter leer; Dortmund-Fazit 5–6 % vs. KPI 4–5 % uneinheitlich; Ansprache uneinheitlich (Grundsteuer/AfA „Sie“, Rest „du“) – Entscheidung nötig. |
