@@ -10,15 +10,20 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 | 1 | nrw.html, ruhrgebiet.html, essen.html, duisburg.html | 2026-12-01 (Einwohner/Fakten korrigiert; Kaufpreise/Mieten nicht verifizierbar, Portale blocken Abruf) |
 | 2 | dortmund.html, bochum.html, gelsenkirchen.html, oberhausen.html | 2026-12-01 (Einwohner IT.NRW, RUB-Studierende, Centro korrigiert; Preise/Mieten nicht verifizierbar) |
 | 3 | duesseldorf.html, koeln.html, krefeld.html, wuppertal.html | – |
-| 4 | muelheim.html, dinslaken.html, voerde.html, angebote.html, anbieter-vergleich.html | – |
+| 4 | muelheim.html, dinslaken.html, voerde.html, wesel.html, huenxe.html, angebote.html, anbieter-vergleich.html | – |
 | 5 | ratgeber-steuern.html, abschreibung-garage-stellplatz.html, garage-verkaufen.html, faq.html | – |
 | 6 | ratgeber-finanzierung.html, garagen-finanzieren-hebeleffekt.html, finanzierungsrechner.html, garage-vs-etf.html | – |
-| 7 | garagen-als-kapitalanlage.html, ratgeber-einsteiger.html, fallstudie-garage-8000-euro-nrw.html, garagen-renditerechner.html | – |
+| 7 | garagen-als-kapitalanlage.html, ratgeber-einsteiger.html, fallstudie-garage-8000-euro-nrw.html, garagen-renditerechner.html, garagenwert-rechner.html | – |
 | 8 | mietvertrag-garage-stellplatz.html, kaution-garage-stellplatz.html, mietanpassung-mieterhoehung-garage.html, kuendigung-garagenmietvertrag.html | – |
 | 9 | nebenkosten-garage-stellplatz.html, instandhaltungsruecklage-tiefgaragenstellplatz.html, garagenversicherung.html, garagenmieter-zahlt-nicht-raeumung-pfandrecht.html | – |
 | 10 | teileigentum-sondernutzungsrecht-garage.html, erbbaurecht-garage-pachtland.html, garagenverordnung-nrw.html, ratgeber-kaufcheckliste.html | – |
 | 11 | wallbox-mietgarage-nachruesten.html, blog-eauto-trend.html, ratgeber-skalierung.html, garagenpark-kaufen-investoren.html | – |
 | 12 | blog-5-fehler.html, blog-mieter-finden.html, index.html, ueber-uns.html | – |
+
+## Hinweise
+
+- Seit 2026 sind viele NRW-Städte zu einheitlichen Grundsteuer-Hebesätzen zurückgekehrt (u. a. Voerde 815 %, Wesel 931 %, Dinslaken 998 %, Hünxe 600 %; Quelle: BdSt NRW Juli 2026). Bei Daten-Checks Hebesatz-Angaben auf Stadtseiten und im Grundsteuer-Artikel prüfen.
+- Marktfaktoren im Garagenwert-Rechner (CITIES in garagenwert-rechner.html) aktualisieren, wenn sich Preise/Mieten einer Stadtseite ändern.
 
 ## Themen-Backlog (Ideen, Reihenfolge ist ein Vorschlag – Search-Console-Daten haben Vorrang)
 
@@ -32,7 +37,7 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 - Garagenhof-Zufahrt & Miteigentum: Rechte, Kosten, Streitfälle
 - Bodenrichtwert verstehen (BORIS.NRW) für Garagenkäufer
 - Teilungsversteigerung bei geerbten Garagen: Ablauf und Alternativen
-- Neue Stadtseiten am Niederrhein / im Ruhrgebiet: Oberhausen-Umland, Wesel, Moers, Bottrop, Herne, Recklinghausen, Hamm
+- Neue Stadtseiten am Niederrhein / im Ruhrgebiet: Oberhausen-Umland, Moers, Bottrop, Herne, Recklinghausen, Hamm
 
 ## Veröffentlichte neue Artikel
 
