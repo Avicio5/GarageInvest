@@ -10,7 +10,7 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 | 1 | nrw.html, ruhrgebiet.html, essen.html, duisburg.html | 2026-12-01 (Einwohner/Fakten korrigiert; Kaufpreise/Mieten nicht verifizierbar, Portale blocken Abruf) |
 | 2 | dortmund.html, bochum.html, gelsenkirchen.html, oberhausen.html | 2026-12-01 (Einwohner IT.NRW, RUB-Studierende, Centro korrigiert; Preise/Mieten nicht verifizierbar) |
 | 3 | duesseldorf.html, koeln.html, krefeld.html, wuppertal.html | – |
-| 4 | muelheim.html, dinslaken.html, angebote.html, anbieter-vergleich.html | – |
+| 4 | muelheim.html, dinslaken.html, voerde.html, angebote.html, anbieter-vergleich.html | – |
 | 5 | ratgeber-steuern.html, abschreibung-garage-stellplatz.html, garage-verkaufen.html, faq.html | – |
 | 6 | ratgeber-finanzierung.html, garagen-finanzieren-hebeleffekt.html, finanzierungsrechner.html, garage-vs-etf.html | – |
 | 7 | garagen-als-kapitalanlage.html, ratgeber-einsteiger.html, fallstudie-garage-8000-euro-nrw.html, garagen-renditerechner.html | – |
@@ -32,7 +32,7 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 - Garagenhof-Zufahrt & Miteigentum: Rechte, Kosten, Streitfälle
 - Bodenrichtwert verstehen (BORIS.NRW) für Garagenkäufer
 - Teilungsversteigerung bei geerbten Garagen: Ablauf und Alternativen
-- Neue Stadtseiten am Niederrhein / im Ruhrgebiet: Oberhausen-Umland, Voerde, Wesel, Moers, Bottrop, Herne, Recklinghausen, Hamm
+- Neue Stadtseiten am Niederrhein / im Ruhrgebiet: Oberhausen-Umland, Wesel, Moers, Bottrop, Herne, Recklinghausen, Hamm
 
 ## Veröffentlichte neue Artikel
 

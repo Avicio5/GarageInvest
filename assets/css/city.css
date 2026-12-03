@@ -76,3 +76,16 @@ h2[id]{scroll-margin-top:84px}
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:24px 0}
 .table-wrap .data-table{margin:0}
 @media (max-width:560px){.data-table th,.data-table td{padding:9px 10px;font-size:13.5px}}
+/* gk-city-fix */
+.portal-grid a.portal-btn{display:flex;align-items:center;gap:12px;padding:16px 18px;border:1px solid var(--border);border-radius:12px;text-decoration:none!important;color:var(--text)!important;font-weight:600;font-size:14.5px;transition:border-color .2s,box-shadow .2s}
+.portal-grid a.portal-btn .portal-btn-label{font-weight:400;margin-top:2px}
+.fazit-box{position:relative}
+.fazit-box>.section-title{color:#fff!important}
+.fazit-box>p{color:rgba(255,255,255,.75)!important}
+.fazit-box .fazit-item-title{color:var(--text)}
+.fazit-box .gesamtbewertung{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;color:rgba(255,255,255,.88)!important}
+.fazit-box .gesamtbewertung strong{color:#fff}
+.info-box,.warn-box{padding:18px 22px;border-radius:12px;border:1px solid var(--border);border-left:3px solid;margin:20px 0}
+.info-box-title,.warn-box-title{font-weight:700;font-size:13.5px;margin-bottom:6px}
+.info-box p,.warn-box p{font-size:14.5px;line-height:1.65;color:var(--text-muted);margin:0}
+.info-box a,.warn-box a{color:var(--navy);font-weight:600}
