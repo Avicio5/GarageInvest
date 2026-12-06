@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://garagenkapital.de/ratgeber.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -110,13 +110,13 @@
   </url>
   <url>
     <loc>https://garagenkapital.de/duesseldorf.html</loc>
-    <lastmod>2026-05-10</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://garagenkapital.de/koeln.html</loc>
-    <lastmod>2026-05-10</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -296,7 +296,7 @@
   </url>
   <url>
     <loc>https://garagenkapital.de/garage-verkaufen.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -321,6 +321,12 @@
   <url>
     <loc>https://garagenkapital.de/garage-zwangsversteigerung-kaufen.html</loc>
     <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://garagenkapital.de/tiefgaragenstellplatz-kapitalanlage.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

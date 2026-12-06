@@ -9,7 +9,7 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 |---|---|---|
 | 1 | nrw.html, ruhrgebiet.html, essen.html, duisburg.html | 2026-12-01 (Einwohner/Fakten korrigiert; Kaufpreise/Mieten nicht verifizierbar, Portale blocken Abruf) |
 | 2 | dortmund.html, bochum.html, gelsenkirchen.html, oberhausen.html | 2026-12-01 (Einwohner IT.NRW, RUB-Studierende, Centro korrigiert; Preise/Mieten nicht verifizierbar) |
-| 3 | duesseldorf.html, koeln.html, krefeld.html, wuppertal.html | – |
+| 3 | duesseldorf.html, koeln.html, krefeld.html, wuppertal.html | 2026-12-06 (Düsseldorf ~620k EW, TG-Preise/-Mieten, unbelegtes „verdreifacht“ ersetzt; Köln TG 15–40k €/80–200 €, „nach München und Berlin“ entfernt; Krefeld ~231k, Wuppertal ~358k EW = Seiten ok; Stichprobe immobilo.de) |
 | 4 | muelheim.html, dinslaken.html, voerde.html, wesel.html, huenxe.html, angebote.html, anbieter-vergleich.html | – |
 | 5 | ratgeber-steuern.html, abschreibung-garage-stellplatz.html, garage-verkaufen.html, faq.html | – |
 | 6 | ratgeber-finanzierung.html, garagen-finanzieren-hebeleffekt.html, finanzierungsrechner.html, garage-vs-etf.html | – |
@@ -23,17 +23,19 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 ## Hinweise
 
 - Seit 2026 sind viele NRW-Städte zu einheitlichen Grundsteuer-Hebesätzen zurückgekehrt (u. a. Voerde 815 %, Wesel 931 %, Dinslaken 998 %, Hünxe 600 %; Quelle: BdSt NRW Juli 2026). Bei Daten-Checks Hebesatz-Angaben auf Stadtseiten und im Grundsteuer-Artikel prüfen.
+- Preis-Stichproben: immobilo.de (Aggregator) ist per WebFetch abrufbar, ImmoScout24/Immowelt blocken. URL-Muster: immobilo.de/kaufen/garage-stellplatz/tiefgarage/<stadt> bzw. /mieten/garage-stellplatz/<stadt>. Kleine Stichproben – nur grobe Plausibilisierung.
 - Marktfaktoren im Garagenwert-Rechner (CITIES in garagenwert-rechner.html) aktualisieren, wenn sich Preise/Mieten einer Stadtseite ändern.
 
 ## Themen-Backlog (Ideen, Reihenfolge ist ein Vorschlag – Search-Console-Daten haben Vorrang)
 
-- Tiefgaragenstellplatz kaufen: Worauf achten? (Teilungserklärung, Hausgeld, Rücklage)
-- Garage als Lagerraum / an Gewerbe vermieten (Umsatzsteuer-Option, Vertrag)
+- Garage als Lagerraum / an Gewerbe vermieten (Umsatzsteuer-Option, Vertrag) – GSC: „garage als lager nutzen“, „garagenvermietung umsatzsteuer“
+- Parkplatz / Außenstellplatz als Kapitalanlage, Parkhaus-Investment (GSC: „parkplatz kaufen“, „in parkplätze investieren“, „parkhaus rendite“, „parkhaus kaufen“ ~120 Impr.)
+- Was darf in der Garage gelagert werden? → eher garagenverordnung-nrw.html ausbauen (GSC Pos. 8–11)
+- abschreibung-garage-stellplatz.html ausbauen: „Nutzungsdauer Garage“, „AfA Tiefgaragenstellplatz“ (GSC Pos. 50–80, Seite rankt kaum)
 - Carport, Stellplatz oder Garage: Was bringt die beste Rendite?
 - Garagenwert ermitteln: Ertragswert, Vergleichswert, Faustformeln
 - Garage kaufen ohne Eigenkapital: Was realistisch ist
 - Duplex-Parker / Doppelparker als Investment
-- Tiefgaragenstellplatz ohne Wohnung kaufen: Grundsteuer, Hausgeld, Vermietung an Externe
 - Garagenhof-Zufahrt & Miteigentum: Rechte, Kosten, Streitfälle
 - Bodenrichtwert verstehen (BORIS.NRW) für Garagenkäufer
 - Teilungsversteigerung bei geerbten Garagen: Ablauf und Alternativen
@@ -45,6 +47,7 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 |---|---|---|
 | 2026-12-01 | grundsteuer-garage-stellplatz.html | Grundsteuer Garage / Stellplatz NRW |
 | 2026-12-01 | garage-zwangsversteigerung-kaufen.html | Garage Zwangsversteigerung kaufen |
+| 2026-12-06 | tiefgaragenstellplatz-kapitalanlage.html | Tiefgaragenstellplatz als Kapitalanlage / Kaufpreis Tiefgaragenstellplatz |
 
 ## Lauf-Protokoll
 
@@ -52,3 +55,4 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 |---|---|---|---|---|
 | 2026-12-01 | grundsteuer-garage-stellplatz.html | 1 | Essen: zweitgrößte (nicht größte) Ruhrgebietsstadt, ~575k EW, „UNESCO-Kulturhauptstadt“ korrigiert; Duisburg ~500k EW, „Meideborn“ entfernt; Ruhrgebiet ~5,1 Mio. EW. Artikel in Sitemap, Ratgeber, Sidebar (alle Seiten), Related (3), Inline-Links (3). | GSC-Ordner in Drive leer; Preise/Mieten Gruppe 1 nicht gegen Portale prüfbar; Essen KPI 5–7 % vs. Tabelle 4,5–6 % uneinheitlich; Hebesätze Essen/Gelsenkirchen 2026 nur als Vorschlag belegt; OVG 14 A 296/26 beobachten. |
 | 2026-12-01 (Sonderlauf) | garage-zwangsversteigerung-kaufen.html | 2 | Dortmund ~600k EW, größte Ruhrgebietsstadt; Bochum ~360k, RUB rund 38.000 Studierende (statt 45.000); Gelsenkirchen ~268k; Oberhausen ~214k, Centro nicht „größtes Einkaufszentrum Europas“. Unbelegte „20–30 % unter Marktwert“ und zvg.de → ZVG-Portal korrigiert; FAQ-Notar-Aussage präzisiert. | GSC-Ordner weiter leer; Dortmund-Fazit 5–6 % vs. KPI 4–5 % uneinheitlich; Ansprache uneinheitlich (Grundsteuer/AfA „Sie“, Rest „du“) – Entscheidung nötig. |
+| 2026-12-06 | tiefgaragenstellplatz-kapitalanlage.html | 3 | Düsseldorf/Köln: EW, TG-Preise/Mieten, KPIs, Metas, Stand Dez 2026; 2 unbelegte Aussagen entfernt. Titles/Metas neu: garagen-als-kapitalanlage (Pos 8,6, CTR 0,17 %), dortmund (Pos 9,8, CTR 0,66 %), garage-verkaufen (+ neuer Abschnitt „Welchen Preis kannst du verlangen?“). Artikel in Sitemap, Ratgeber, Sidebar (alle 60 Seiten inkl. 404), Related (3), Inline-Links (4). GSC-Export 01.12. (3 Monate) genutzt. | Krefeld/Wuppertal: Rendite-Spalte passt rechnerisch nicht zu Preis-/Mietspannen (z. B. Außenstellplatz 6–13k/40–60 € ≙ 5,5–8 %, Tabelle 4–5 %) – Tabellen neu kalibrieren? Köln Außenstellplatz 20–40k € unbelegt hoch. Ansprache „Sie“ vs. „du“ weiter offen. |
