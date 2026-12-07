@@ -24,16 +24,20 @@
 /favicon*
   Cache-Control: public, max-age=2592000
 
-# Download-Assets (Checkliste, Mietvertrag-Muster): 7 Tage,
+# Download-Assets (Checkliste, Mietvertrag-Muster): noindex, damit
+# Google die Artikelseite rankt statt der nackten Datei (ohne Navigation/Ads).
+# Cache 7 Tage,
 # danach Revalidierung. Bewusst NICHT "immutable", da die
 # Dateinamen nicht content-gehasht sind – bei einer inhaltlichen
 # Aktualisierung unter gleichem Dateinamen soll der Browser
 # innerhalb der Cache-Zeit trotzdem irgendwann neu prüfen.
 /*.pdf
   Cache-Control: public, max-age=604800, must-revalidate
+  X-Robots-Tag: noindex
 
 /*.docx
   Cache-Control: public, max-age=604800, must-revalidate
+  X-Robots-Tag: noindex
 
 # Sitemap/robots: kurz cachen, wird von Crawlern regelmäßig neu geholt
 /sitemap.xml
