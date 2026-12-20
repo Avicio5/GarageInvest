@@ -78,3 +78,11 @@ h2[id]{scroll-margin-top:84px}
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:24px 0}
 .table-wrap .data-table{margin:0}
 @media (max-width:560px){.data-table th,.data-table td{padding:9px 10px;font-size:13.5px}}
+
+/* gk-boxes: Abstände/Rahmen wie in legal-article.css (fehlten hier) */
+.info-box,.warn-box,.green-box{padding:20px 24px;margin:28px 0;border:1px solid var(--border);border-left-width:3px;border-radius:0 10px 10px 0}
+.warn-box{border-color:#fecaca;border-left-color:#dc2626!important}
+.green-box{border-color:#bbf7d0;border-left-color:#16a34a!important}
+.info-box-title,.warn-box-title,.green-box-title{font-size:11px;margin-bottom:10px}
+.article-cta{padding:32px;margin:48px 0;border:1px solid rgba(15,36,68,.12);border-radius:12px;text-align:center}
+.article-cta h3{margin-top:0}
