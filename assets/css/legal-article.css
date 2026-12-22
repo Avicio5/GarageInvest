@@ -90,3 +90,18 @@ h2[id]{scroll-margin-top:84px}
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:24px 0}
 .table-wrap .data-table{margin:0}
 @media (max-width:560px){.data-table th,.data-table td{padding:9px 10px;font-size:13.5px}}
+
+/* gk-vorlagen */
+.gk-vorlagen{display:grid;gap:16px;margin:24px 0 36px}
+.gk-v-card{display:flex;gap:18px;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px;box-shadow:var(--shadow-sm);scroll-margin-top:84px}
+.gk-v-icon{flex:none;width:52px;height:52px;border-radius:12px;background:#eef2f9;display:flex;align-items:center;justify-content:center;font-size:25px}
+.gk-v-main{flex:1;min-width:0}
+.gk-v-main h3{margin:0 0 6px;font-size:19px}
+.gk-v-main p{margin:0 0 14px;font-size:15px;line-height:1.6}
+.gk-v-btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.article-body a.gk-v-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 18px;border-radius:10px;background:var(--navy);color:#fff!important;font-size:14px;font-weight:700;text-decoration:none;border:1px solid var(--navy)}
+.article-body a.gk-v-btn.alt{background:#fff;color:var(--navy)!important}
+.article-body a.gk-v-btn:hover{opacity:.88}
+.article-body a.gk-v-more{font-size:14px;font-weight:600;color:var(--gold)}
+.gk-v-new{display:inline-block;margin-left:6px;padding:2px 9px;border-radius:99px;background:#15803d;color:#fff;font-family:"Plus Jakarta Sans",sans-serif;font-size:11px;font-weight:700;vertical-align:3px}
+@media (max-width:560px){.gk-v-card{padding:18px;gap:14px}.gk-v-icon{width:42px;height:42px;font-size:21px}}

@@ -19,6 +19,9 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 | 10 | teileigentum-sondernutzungsrecht-garage.html, erbbaurecht-garage-pachtland.html, garagenverordnung-nrw.html, ratgeber-kaufcheckliste.html | – |
 | 11 | wallbox-mietgarage-nachruesten.html, blog-eauto-trend.html, ratgeber-skalierung.html, garagenpark-kaufen-investoren.html | – |
 | 12 | blog-5-fehler.html, blog-mieter-finden.html, index.html, ueber-uns.html | – |
+| 13 | bottrop.html, herne.html, moers.html | 2026-12-22 (neu erstellt) |
+| 14 | recklinghausen.html, hamm.html, moenchengladbach.html | 2026-12-22 (neu erstellt) |
+| 15 | vorlagen.html, autobestand-deutschland-garagen-nachfrage.html, flaechenknappheit-garagen-wert.html | 2026-12-22 (neu erstellt) |
 
 ## Hinweise
 
@@ -39,6 +42,12 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 - In .fazit-box keine Links setzen: Linkfarbe ist dort per !important dunkelblau auf dunkelblau, also unsichtbar.
 - WebFetch braucht URLs, die vorher in einer WebSearch auftauchten; gesetze-im-internet.de und immobilo.de deshalb immer erst per Suche aufrufen.
 
+- Stadtseiten Bottrop, Herne, Moers, Recklinghausen, Hamm, Mönchengladbach: Kaufpreise sind Richtwerte (mittlere Jahresmiete ÷ 5–7 %), keine Angebotspreise; im Rechner Faktor 16,7. Sobald echte Kaufangebote vorliegen, Tabelle, KPI, nrw.html, ruhrgebiet.html und CITIES nachziehen.
+- Pkw-Zahlen (Autobestand-Artikel) jährlich ab Ende Juli mit der neuen Destatis-Meldung aktualisieren.
+- Title/Meta von kuendigung-garagenmietvertrag am 2026-12-22 geändert (Fokus Frist & Vorlage) – Wirkung ab Februar 2027 bewerten.
+- Neue Vorlagen immer auch in vorlagen.html eintragen.
+- Aussagen zur Wertentwicklung: nie „sichergestellt“ oder „garantiert“, immer mit Gegenargumenten.
+
 ## Themen-Backlog (Ideen, Reihenfolge ist ein Vorschlag – Search-Console-Daten haben Vorrang)
 
 - Garage als Lagerraum / an Gewerbe vermieten (Umsatzsteuer-Option, Vertrag) – GSC: „garage als lager nutzen“, „garagenvermietung umsatzsteuer“
@@ -55,7 +64,8 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 - Teilungsversteigerung bei geerbten Garagen: Ablauf und Alternativen
 - Verkehrswert Garage ermitteln (GSC: „wert garage ermitteln“ 34, „verkehrswert garage ermitteln“ 29, „verkehrswert garage“ 26, „wertermittlung garage“ 19) → garagenwert-rechner.html um Erklärteil (Vergleichs-/Ertragswert, ImmoWertV-Bewirtschaftungskosten) ausbauen statt neuer Artikel
 - mietvertrag-garage-stellplatz.html: viele Vertrags-Queries auf Pos. 40–70 („mietvertrag garage“ 109, „garagenmietvertrag“ 91, „mietvertrag stellplatz“ 44) → Seite weiter ausbauen (Stellplatz-/Tiefgaragen-Varianten, Untermiete)
-- Neue Stadtseiten am Niederrhein / im Ruhrgebiet: Oberhausen-Umland, Moers, Bottrop, Herne, Recklinghausen, Hamm
+- Neue Stadtseiten (Wunsch Fynn, 2026-12-22): Radius von Dinslaken aus schrittweise auf fast ganz NRW ausweiten, z. B. Bielefeld und Münster. Keine Großstädte außerhalb NRW. Erst weiterbauen, wenn die 6 Städte vom 22.12. indexiert sind (Coverage-Export prüfen), dann höchstens 2–3 pro Monat und nur mit echten Mietdaten.
+- Idee, noch nicht beauftragt: Stellplatz-Atlas NRW (Pkw-Dichte je Stadt, Knappheits-Score)
 
 ## Veröffentlichte neue Artikel
 
@@ -66,6 +76,9 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 | 2026-12-06 | tiefgaragenstellplatz-kapitalanlage.html | Tiefgaragenstellplatz als Kapitalanlage / Kaufpreis Tiefgaragenstellplatz |
 | 2026-12-13 | parkplatz-kaufen-kapitalanlage.html | Parkplatz kaufen (Kapitalanlage), Parkhaus kaufen / Rendite |
 | 2026-12-20 | garagen-bauen-und-vermieten.html | Garagen bauen und vermieten, Kredit für Garagenbau, Baugenehmigung Garage NRW 2026 |
+| 2026-12-22 | autobestand-deutschland-garagen-nachfrage.html | Autobestand Deutschland, Pkw-Dichte |
+| 2026-12-22 | flaechenknappheit-garagen-wert.html | Garage Wertentwicklung / Flächenknappheit |
+| 2026-12-22 | vorlagen.html | Vorlagen Garage / Stellplatz kostenlos |
 
 ## Lauf-Protokoll
 
@@ -78,3 +91,4 @@ Die Routine liest sie zu Beginn jedes Laufs und schreibt sie am Ende fort.
 | 2026-12-13 | parkplatz-kaufen-kapitalanlage.html | 4 | Mülheim: EW ~173k, Mieten Außen 25–55 €/Garage 70–100 €/TG 70–110 € (Stichprobe Dez 2026), Rendite 6–7 %, Ruhrgebiet-Übersicht + Garagenwert-Rechner (85 €, Faktor 15,2) nachgezogen, Stand Dez 2026. Dinslaken ~67k EW. Hünxe ~13.700 EW. Anbieter-Vergleich: „AfA bis 5 %“ → 2–3 % linear mit Fußnote. Titles/Metas Wuppertal + Duisburg (Pos. ~9, CTR 1,2–1,6 %) nach Dortmund-Muster. Artikel in Sitemap, Ratgeber, Sidebar (alle 61 Seiten), Related (4), Inline-Links (3). GSC-Export 01.12. (3 Monate) genutzt. | Anbieter-Vergleich: Einstieg SPEICHER-BOX laut Website inzwischen ab 14.500 €, Investor-Standorte (Eschweiler, Dorsten, Bielefeld, Erfurt, Leipzig) weichen ab; personelle/Standort-Überschneidungen zwischen SPEICHER-BOX und BOX!T – Seite inhaltlich überarbeiten? angebote.html: Inserate von Aug 2026, Links nicht prüfbar (immowelt blockt). Dinslaken: Garagenmieten laut Kleinanzeigen eher 90–120 € (Tabelle 60–100 €), Wohnungs-/Hauspreise unbelegt. |
 | 2026-12-13 (Nachtrag auf Wunsch Fynn) | – | Audit sitewide | anbieter-vergleich.html neu als Ratgeber „Self-Storage-Investment prüfen“ (Faktenvergleich mit Quellen, keine Punktwertungen, Rechenbeispiel, Prüfliste). angebote.html neu als Such-Hub für 15 Städte + datierte Marktstichprobe (immobilo, Nov/Dez 2026). Gründlicher Audit aller Seiten (5 parallele Prüfer): u. a. WEG-Reform 2020 (Stellplätze = Räume) in Teileigentum-Seite, ErbbauRG-Links/§ 27/§ 32, Zweckentfremdung → § 7 StellplatzVO NRW, § 580a Abs. 2, Textform §§ 550/578, Preisklauselgesetz bei Indexmiete, § 556a Abs. 3, falsches BGH-Az. entfernt, unbelegtes OLG-Urteil entfernt, Wallbox-Förderung (Bundesprogramm beendet, progres.nrw), Garagenrabatt 1 % statt 5 %, FAQ (25.000 €-Grenze, AfA 2/3 %, kein Schlosstausch), Kreditzinsen (Bundesbank Okt. 2026), Finanzierungsrechner-Bug (Gesamtkosten doppelt, EK-Rendite), Rechner-Defaults (9,4 % NK, 106 € Rücklage), Fallstudie Notarkosten (343 € → 7,0 %), Stadt-KPIs einheitlich = Einzelgarage, Dinslaken (A59, RE-Linien, Mietreihe miet-check, Immopreise immoportal), Startseite (Ticker nur eigene Städte, +10 weitere), CSS-Quote-Bug in nrw.html/blog.html. | Datenschutzerklärung: nennt kein AdSense, keine Einwilligung/CMP, veraltete Google-Fonts- und Hosting-Angaben, Unsplash fehlt – rechtlich prüfen lassen. Köln TG-Preisspanne (Angebote 9.900–69.000 €) ggf. erweitern. Marktstichprobe auf angebote.html in den Wochenläufen erneuern. |
 | 2026-12-20 | garagen-bauen-und-vermieten.html | 5 | Neue 50-m²-Regel der BauO NRW (seit 1.9.2026) im neuen Artikel und als Abschnitt in garagenverordnung-nrw.html. Steuern: § 19 Abs. 2/3, § 18 UStG, Abschnitt Verzicht. AfA: Abschnitt Nutzungsdauer (§ 7 EStG vs. ImmoWertV, AfA-Tabelle 19/9 Jahre, BFH IX R 26/04). Finanzierung: Abschnitt Kredit für Garagenbau, Title/Meta neu. Steuern: Title/Meta neu. Marktstichprobe angebote.html: 2 Zeilen ergänzt (Dortmund Phoenix-See, Xanten). CSS-Fehler behoben: Hinweisboxen und CTAs auf 9 Hub-Seiten ohne Innenabstand (?v=20261220); AdSense-Slot auf ratgeber-steuern.html aus der Warnbox geholt. Artikel in Sitemap, Ratgeber, Sidebar (alle 62 Seiten), Related (4), Inline-Links (5). GSC-Export 01.12. (3 Monate) genutzt; Coverage-Export 07.12.: 49 Seiten indexiert, 7 nicht, keine echten Fehler. | Neuer GSC-Export ab Mitte Januar nötig. Baukosten im neuen Artikel stammen von Preisportalen, Reihengaragen-Preis Stand 2024 – echte Anbieterangebote wären besser. Datenschutzerklärung weiter offen. Marktstichprobe: Duisburg aktuell ohne Treffer, Moers-Zeilen nicht erneut geprüft. |
+| 2026-12-22 (Wunschliste Fynn) | 2 Artikel, Vorlagen-Center, 6 Städte | – | Neu: 6 Stadtseiten (Mieten aus Stichproben Immosuchmaschine/Immowelt/Immobilo, Hebesätze BdSt NRW Juli 2026, Hamm laut Satzung), Kündigungsvorlage DOCX/PDF, Karte/Rechner/Angebote/NRW auf 21 Städte erweitert, Sidebar-Gruppe „Markt & Trends“, Score-Box-Innenabstand, ?v=20261222a. | Kaufangebote für 4 der 6 Städte fehlen. Hebesatz Herne/Mönchengladbach/Moers/Recklinghausen nur aus BdSt-Tabelle. Nächster Sonntagslauf: wegen der vielen neuen Seiten keinen neuen Artikel schreiben, nur Datencheck Gruppe 6. |
